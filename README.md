@@ -1,9 +1,10 @@
 # WestPlay 拉拉货 + 客车管家
 
-基于 **WestPlay CN Vision** 的插件整合项目，给欧卡2客车模式增加一个更实用的任务 App，同时保留并增强拉拉货。
+基于 **WestPlay**（原作者 enes-less）及其国内改良版 **WestPlay CN Vision**（LucianLuu）的插件整合项目，给欧卡2客车模式增加一个更实用的任务 App，同时保留并增强拉拉货。
 
 - **客车管家 1.2.0**：旅游/合约任务浏览、真实停靠站、已到访标记、实时价格、单价/公里、起点客运站导航、离我最近排序
 - **拉拉货 1.5.0**：原有货运/货物市场功能、实时价格、单价/公里、离我最近排序
+- **关于与声明 1.0.0**：作者署名、个人声明、支持链接、反馈 Q 群
 - 合并后端 `westplay_lala.dll`，共用连通 WestPlay 的本地回环桥
 
 ## 下载
@@ -27,7 +28,7 @@
    powershell -NoProfile -ExecutionPolicy Bypass -File ".\WestPlay-Lala-Coach-1.7.0\install.ps1"
    ```
 
-5. 启动欧卡2，打开 WestPlay，在 Home 中选择“客车管家”或“拉拉货”。
+5. 启动欧卡2，打开 WestPlay，在 Home 中选择“客车管家”“拉拉货”或“关于与声明”。
 
 仅插件包：
 
@@ -45,8 +46,16 @@ powershell -NoProfile -ExecutionPolicy Bypass -File ".\install.ps1"
 - 搜索只匹配起点和终点，不匹配中途停靠站
 - 起点客运站导航：读取任务的 `sourceStop`，选择附近道路节点，调用游戏原生导航
 - 站点显示/隐藏和已到访标记
+- **不自动接单**；接单仍在游戏任务市场完成，接单后游戏自动导航到最终目的地
 
-## 拉拉货主要功能大体与客车管家功能一致
+## 关于与声明
+
+新增独立 App“关于与声明”，内容包括：
+
+- 个人声明：项目基于 WestPlay 及国内改良版，新增与游戏内容相关的 App；后续视情况继续添加公司、车库、银行等相关 App；个人制作可能有未测试出的 bug，问题欢迎 Q 群反馈，个人承诺永不收费
+- 原作者与国内改良版作者
+- 我的 B站、爱发电、GitHub
+- 问题反馈 Q 群：**917481530**
 
 ## 兼容性
 
@@ -56,13 +65,16 @@ powershell -NoProfile -ExecutionPolicy Bypass -File ".\install.ps1"
 
 ## 许可证与原作者
 
-本项目基于 **WestPlay CN Vision**（原作者 **LucianLuu**，GPLv3）修改和扩展：
-
-- 原项目：<https://github.com/LucianLuu/WestPlay-CN-Vision>
-- 本项目按 **GNU GPLv3** 分发；许可证见 [LICENSE](LICENSE)
+- 原作者：**enes-less**；原项目：<https://github.com/enes-less/WestPlay>
+- 国内改良版作者：**LucianLuu**；项目：<https://github.com/LucianLuu/WestPlay-CN-Vision>
+- 本项目基于 WestPlay 及其国内改良版修改和扩展，并按 **GNU GPLv3** 分发；许可证见 [LICENSE](LICENSE)
 - 第三方组件声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 - 本仓库不是 WestPlay 官方发行版；原作者不承担本修改版的维护责任
-- 维护者：**fsrm0v0**
+- 维护者：**fsrm0v0**：<https://github.com/fsrm0v0/WestPlay-Lala-Coach>
+- 我的 B站：<https://space.bilibili.com/1745471205>
+- 我的爱发电：<https://afdian.com/a/FSRM_0v0>
+- 问题反馈 Q 群：**917481530**
+- 个人承诺：**永不收费**
 
 ## 源码
 
@@ -75,3 +87,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File ".\install.ps1"
 - 合并安装包：1.7.0
 - 客车管家：1.2.0
 - 拉拉货：1.5.0
+- 关于与声明：1.0.0
