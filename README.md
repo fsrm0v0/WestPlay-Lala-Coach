@@ -1,0 +1,76 @@
+# WestPlay 拉拉货 + 客车管家
+
+基于 **WestPlay CN Vision** 的插件整合项目，给欧卡2客车模式增加一个更实用的任务 App，同时保留并增强拉拉货。
+
+- **客车管家 1.2.0**：旅游/合约任务浏览、真实停靠站、已到访标记、实时价格、单价/公里、起点客运站导航、离我最近排序
+- **拉拉货 1.5.0**：原有货运/货物市场功能、实时价格、单价/公里、离我最近排序
+- 合并后端 `westplay_lala.dll`，共用连通 WestPlay 的本地回环桥
+
+## 下载
+
+发布页：[Releases](https://github.com/fsrm0v0/WestPlay-Lala-Coach/releases)
+
+- `WestPlay-Lala-Coach-1.7.0-full.zip`：完整包，包含 **WestPlay 3.1.2 官方安装器**、插件安装包、源码包、许可证和安装说明
+- `WestPlay-Lala-Coach-1.7.0.zip`：仅插件包（需要自己先安装 WestPlay 3.1.2）
+- `WestPlay-Lala-Coach-1.7.0-source.zip`：WestPlay 源码快照 + 3.1.2 UI 源码 + 插件源码
+
+## 安装
+
+完整包：
+
+1. 完全退出欧卡2和 WestPlay。
+2. 解压完整包，运行 `WestPlay_3.1.2_x64-setup.exe` 安装 WestPlay。
+3. 如果 WestPlay 自动启动，先退出它。
+4. 运行 `Install.cmd`，或执行：
+
+   ```powershell
+   powershell -NoProfile -ExecutionPolicy Bypass -File ".\WestPlay-Lala-Coach-1.7.0\install.ps1"
+   ```
+
+5. 启动欧卡2，打开 WestPlay，在 Home 中选择“客车管家”或“拉拉货”。
+
+仅插件包：
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File ".\install.ps1"
+```
+
+安装器会自动查找 WestPlay，并备份旧的 DLL、App 和 `plugins.json`，不会改动 WestPlay 的 `ui/assets`。
+
+## 客车管家主要功能
+
+- 合约任务 / 旅游任务切换
+- 实时价格与 `€xx.xx/km`
+- 按距离、价格、单价/公里、离我最近、停靠站数、时长排序
+- 搜索只匹配起点和终点，不匹配中途停靠站
+- 起点客运站导航：读取任务的 `sourceStop`，选择附近道路节点，调用游戏原生导航
+- 站点显示/隐藏和已到访标记
+- **不自动接单**；接单仍在游戏任务市场完成，接单后游戏自动导航到最终目的地
+
+## 兼容性
+
+- Euro Truck Simulator 2 **1.62.4.2**
+- WestPlay **3.1.2 CN Vision** 或带 `westplay-plugin-host/1` 的版本
+- 导航和实时价格使用当前版本地址，游戏升级后可能需要适配
+
+## 许可证与原作者
+
+本项目基于 **WestPlay CN Vision**（原作者 **LucianLuu**，GPLv3）修改和扩展：
+
+- 原项目：<https://github.com/LucianLuu/WestPlay-CN-Vision>
+- 本项目按 **GNU GPLv3** 分发；许可证见 [LICENSE](LICENSE)
+- 第三方组件声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+- 本仓库不是 WestPlay 官方发行版；原作者不承担本修改版的维护责任
+- 维护者：**fsrm0v0**
+
+## 源码
+
+- 插件源码、WestPlay 源码快照和 3.1.2 UI 源码都放在发布包 `WestPlay-Lala-Coach-1.7.0-source.zip` 中。
+- 源码包中的 `README-SOURCE.md` 说明了版本对应、修改内容和构建方式。
+- 本仓库不包含任何私有签名密钥。
+
+## 版本
+
+- 合并安装包：1.7.0
+- 客车管家：1.2.0
+- 拉拉货：1.5.0
