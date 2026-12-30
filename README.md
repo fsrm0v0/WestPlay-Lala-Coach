@@ -4,7 +4,7 @@
 
 - **客车管家 1.2.0**：旅游/合约任务浏览、真实停靠站、已到访标记、实时价格、单价/公里、起点客运站导航、离我最近排序
 - **拉拉货 1.5.0**：原有货运/货物市场功能、实时价格、单价/公里、离我最近排序
-- **关于与声明 1.0.0**：作者署名、个人声明、支持链接、反馈 Q 群
+- **设置 1.0.0**：默认排序、独立个人声明页、作者署名、支持链接、反馈 Q 群
 - 合并后端 `westplay_lala.dll`，共用连通 WestPlay 的本地回环桥
 
 ## 下载
@@ -28,7 +28,7 @@
    powershell -NoProfile -ExecutionPolicy Bypass -File ".\WestPlay-Lala-Coach-1.7.0\install.ps1"
    ```
 
-5. 启动欧卡2，打开 WestPlay，在 Home 中选择“客车管家”“拉拉货”或“关于与声明”。
+5. 启动欧卡2，打开 WestPlay，在 Home 中选择“客车管家”“拉拉货”或“设置”。
 
 仅插件包：
 
@@ -36,7 +36,7 @@
 powershell -NoProfile -ExecutionPolicy Bypass -File ".\install.ps1"
 ```
 
-安装器会自动查找 WestPlay，并备份旧的 DLL、App 和 `plugins.json`，不会改动 WestPlay 的 `ui/assets`。
+安装器会自动查找 WestPlay，并备份旧的 DLL、App 和 `plugins.json`。安装器还会把 WestPlay 左下角 B站 / GitHub / 爱发电按钮的链接替换为本项目作者的链接（修改 `ui/assets/companion-*.js`，保留 `.bak-links-时间` 备份；WestPlay 更新后重新运行安装器即可）。
 
 ## 客车管家主要功能
 
@@ -48,11 +48,12 @@ powershell -NoProfile -ExecutionPolicy Bypass -File ".\install.ps1"
 - 站点显示/隐藏和已到访标记
 - **不自动接单**；接单仍在游戏任务市场完成，接单后游戏自动导航到最终目的地
 
-## 关于与声明
+## 设置
 
-新增独立 App“关于与声明”，内容包括：
+新增独立 App“设置”，内容包括：
 
-- 个人声明：项目基于 WestPlay 及国内改良版，新增与游戏内容相关的 App；后续视情况继续添加公司、车库、银行等相关 App；个人制作可能有未测试出的 bug，问题欢迎 Q 群反馈，个人承诺永不收费
+- 客车管家/拉拉货默认排序设置
+- 独立“个人声明”页面：项目基于 WestPlay 及国内改良版，新增与游戏内容相关的 App；后续视情况继续添加公司、车库、银行等相关 App；个人制作可能有未测试出的 bug，问题欢迎 Q 群反馈，个人承诺永不收费
 - 原作者与国内改良版作者
 - 我的 B站、爱发电、GitHub
 - 问题反馈 Q 群：**917481530**
@@ -87,4 +88,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File ".\install.ps1"
 - 合并安装包：1.7.0
 - 客车管家：1.2.0
 - 拉拉货：1.5.0
-- 关于与声明：1.0.0
+- 设置：1.0.0
