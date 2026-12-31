@@ -15,6 +15,7 @@
 - `WestPlay-Lala-Coach-1.7.0-full.zip`：完整包，包含 **WestPlay 3.1.2 官方安装器**、插件安装包、源码包、许可证和安装说明
 - `WestPlay-Lala-Coach-1.7.0.zip`：仅插件包（需要自己先安装 WestPlay 3.1.2）
 - `WestPlay-Lala-Coach-1.7.0-source.zip`：WestPlay 源码快照 + 3.1.2 UI 源码 + 插件源码
+- `WestPlay-Lala-Coach-Uninstall.exe`：一键卸载整个 WestPlay 和本插件（不删除欧卡2游戏本体、存档和其他第三方插件）
 
 ## 安装
 
