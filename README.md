@@ -43,7 +43,7 @@
 powershell -NoProfile -ExecutionPolicy Bypass -File ".\install.ps1"
 ```
 
-安装器会自动查找 WestPlay，并备份旧的 DLL、App 和 `plugins.json`。安装器还会修改 WestPlay 的支持页和侧边栏：左下角 B站 / GitHub / 爱发电按钮改为本项目作者链接，“支持我”页按钮改为作者爱发电，并在侧边栏新增“个人声明”页面。补丁会同时更新本地 UI 文件和 `westplay.exe` 内嵌的同伴界面，并修改 exe 内置支持链接；保留 `.bak-ui-时间` 备份。WestPlay 更新后重新运行安装器即可。
+安装器支持 WestPlay 官方默认安装位置 `%LOCALAPPDATA%\WestPlay` 和游戏目录里的 `WestPlay`，会自动识别当前使用的 WestPlay，把三个 App 装进该 WestPlay 的 `ui\plugins`，把共享 DLL 装进游戏目录的插件目录。安装器会自动备份旧的 DLL、App 和 `plugins.json`。安装器还会修改 WestPlay 的支持页和侧边栏：左下角 B站 / GitHub / 爱发电按钮改为本项目作者链接，“支持我”页按钮改为作者爱发电，并在侧边栏新增“个人声明”页面。补丁会同时更新本地 UI 文件和 `westplay.exe` 内嵌的同伴界面，并修改 exe 内置支持链接；保留 `.bak-ui-时间` 备份。WestPlay 更新后重新运行安装器即可。
 
 ## 客车管家主要功能
 
