@@ -11,13 +11,20 @@
 
 发布页：[Releases](https://github.com/fsrm0v0/WestPlay-Lala-Coach/releases)
 
+- `WestPlay-Lala-Coach-1.7.0-Setup.exe`：**单文件一键安装包**，推荐分享给别人使用；会自动检测/安装 WestPlay 3.1.2，替换旧插件并安装“客车管家”“拉拉货”“设置”
 - `WestPlay-Lala-Coach-1.7.0-full.zip`：完整包，包含 **WestPlay 3.1.2 官方安装器**、插件安装包、源码包、许可证和安装说明
 - `WestPlay-Lala-Coach-1.7.0.zip`：仅插件包（需要自己先安装 WestPlay 3.1.2）
 - `WestPlay-Lala-Coach-1.7.0-source.zip`：WestPlay 源码快照 + 3.1.2 UI 源码 + 插件源码
 
 ## 安装
 
-完整包：
+最简单的方式：直接下载并双击 `WestPlay-Lala-Coach-1.7.0-Setup.exe`。
+
+- 安装器会自动查找 WestPlay；如果还没安装，会启动随包的 WestPlay 3.1.2 官方安装器。
+- 安装器会自动备份并替换旧版 `lala`、`coach`、`settings` 插件和共享 DLL，然后重新安装三个 App。
+- 安装过程中会提示退出 ETS2 和 WestPlay；请从右下角托盘完全退出 WestPlay 后按回车继续。
+
+完整包 ZIP 也内置了同样的 `Setup.cmd`，解压后双击即可；手动安装方式如下：
 
 1. 完全退出欧卡2和 WestPlay。
 2. 解压完整包，运行 `WestPlay_3.1.2_x64-setup.exe` 安装 WestPlay。
